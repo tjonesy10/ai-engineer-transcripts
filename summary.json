@@ -1,0 +1,19 @@
+{
+ "videos_total": 1624,
+ "by_tab": {
+  "videos": 1574,
+  "streams": 40,
+  "shorts": 10
+ },
+ "transcripts": 1622,
+ "source_youtube": 725,
+ "source_ai_engineer": 897,
+ "manual": 3,
+ "auto": 1619,
+ "no_transcript": 2,
+ "no_transcript_by_status": {
+  "missing": 2
+ },
+ "upload_date_min": "2023-10-20",
+ "upload_date_max": "2026-12-17"
+}
