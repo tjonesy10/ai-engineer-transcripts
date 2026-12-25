@@ -81,6 +81,7 @@ TOPICS = {
     "research-agents": ("Research agents and AI for science", r"deep research|research agents?|auto ?research|ai scientists?|scientific discovery"),
     "structured-outputs": ("Structured outputs and tool calling", r"structured outputs?|function calling|tool call(?:s|ing)?|json schema|pydantic"),
     "voice": ("Voice and realtime AI", r"voice (?:agent|ai|mode)s?|text[- ]to[- ]speech|speech[- ]to[- ]text|turn detection|livekit"),
+    "world-models": ("World models", r"world (?:action |interface |foundation )?models?|jepa"),
 }
 
 

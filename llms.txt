@@ -28,6 +28,11 @@ If you can run Python, clone the repository and use `aie.py` instead. It searche
 - [Research agents and AI for science](https://raw.githubusercontent.com/tjonesy10/ai-engineer-transcripts/main/topics/research-agents.md)
 - [Structured outputs and tool calling](https://raw.githubusercontent.com/tjonesy10/ai-engineer-transcripts/main/topics/structured-outputs.md)
 - [Voice and realtime AI](https://raw.githubusercontent.com/tjonesy10/ai-engineer-transcripts/main/topics/voice.md)
+- [World models](https://raw.githubusercontent.com/tjonesy10/ai-engineer-transcripts/main/topics/world-models.md)
+
+## Research papers
+
+- [World models](https://raw.githubusercontent.com/tjonesy10/ai-engineer-transcripts/main/research/world-models.md): 31 papers with summaries and related talks
 
 ## Tools
 

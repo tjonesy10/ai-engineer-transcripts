@@ -22,6 +22,10 @@ python3 aie.py read qZj7sqmidqA --at 12:33                        # check the co
 
 The first command builds a search index of about 90 MB in `.cache/`, which takes a few seconds. The index rebuilds when the transcripts change.
 
+### Read the research
+
+[World models](research/world-models.md): 31 papers with short summaries, linked to related talks.
+
 ### Connect an MCP client
 
 Claude Code reads `.mcp.json` when you open this repository. For other clients that use the `mcpServers` format, add this with your own path:
@@ -90,6 +94,7 @@ llms.txt                   entry point for AIs that can only fetch URLs
 aie.py                     search, read, and MCP server
 .mcp.json                  MCP configuration
 topics/                    generated list of talks for each topic
+research/                  reading lists of research papers, linked to related talks
 benchmark/                 50 questions that measure search quality
 tests/                     tests for aie.py and the benchmark
 index.json                 one record per channel video, newest first
