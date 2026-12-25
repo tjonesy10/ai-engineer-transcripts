@@ -14,8 +14,17 @@ Each question ran once, exactly as written. Hit@k is the share of questions whos
 | System | Talk Hit@5 | Talk Hit@20 | Passage Hit@5 | Passage Hit@20 |
 | --- | ---: | ---: | ---: | ---: |
 | Keyword search (`aie.py`) | 38% | 50% | 32% | 38% |
+| Semantic search (experiment) | 48% | 58% | 34% | 44% |
+| Hybrid search (experiment) | 52% | 70% | 40% | 56% |
 
 A passage counts as found when a result from the source talk starts within 90 seconds of it.
+
+Compared with keyword search, hybrid search found 11 more source talks in the top 20 and lost 1.
+
+The experiments aren't part of `aie.py`. Their raw results are in `runs/`, so you can score them again with `--run`. Both used the same passages as `aie.py`:
+
+- **Semantic** ranks passages by cosine similarity between `all-MiniLM-L6-v2` embeddings of the question and of each passage with its title.
+- **Hybrid** merges the top 200 semantic and top 200 keyword results with reciprocal rank fusion (k = 60). Its settings weren't tuned.
 
 ## How the questions were made
 
