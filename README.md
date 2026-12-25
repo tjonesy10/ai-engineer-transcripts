@@ -41,7 +41,7 @@ The server provides three read-only tools: `find_talks`, `search_passages`, and 
 
 ### Limitations
 
-- Search matches keywords and known spelling variants, not meaning. Try several phrasings.
+- Search matches keywords and known spelling variants, not meaning. One search finds the source talk in the top 20 for half of the [benchmark questions](benchmark/README.md), so try several phrasings.
 - Talks are speakers' claims, not verified facts. Check the date and the original source.
 - Search skips livestreams by default because they often repeat individual talks. To include them, use `--streams`.
 - The `--event` filter finds only talks with a recorded event. The 725 YouTube-sourced transcripts have none.
@@ -90,7 +90,8 @@ llms.txt                   entry point for AIs that can only fetch URLs
 aie.py                     search, read, and MCP server
 .mcp.json                  MCP configuration
 topics/                    generated list of talks for each topic
-tests/                     tests for aie.py
+benchmark/                 50 questions that measure search quality
+tests/                     tests for aie.py and the benchmark
 index.json                 one record per channel video, newest first
 index.csv                  same records as CSV
 summary.json               counts by tab, source, caption type and status
