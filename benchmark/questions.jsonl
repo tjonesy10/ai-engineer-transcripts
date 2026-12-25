@@ -1,0 +1,50 @@
+{"id": "q01", "split": "dev", "question": "How common are serious security misconfigurations in production ML deployments?", "video_id": "XjI-AR4pt7Y", "stamp": "08:08"}
+{"id": "q02", "split": "test", "question": "Why wasn't PyTorch a good fit for serving generative models, and what filled the gap?", "video_id": "7BcQdtRA3Tc", "stamp": "06:21"}
+{"id": "q03", "split": "dev", "question": "How can graph algorithms and vector similarity be combined to retrieve an agent's past conversations?", "video_id": "LLuKshphGOE", "stamp": "17:53"}
+{"id": "q04", "split": "test", "question": "Should I add an intermediate detailed design between a high-level spec and agent-written code?", "video_id": "DqtmZE6Hl0g", "stamp": "05:52"}
+{"id": "q05", "split": "dev", "question": "What do agents that click around in user interfaces have that tool-calling chatbots lack?", "video_id": "Dj0b_cEBHBI", "stamp": "11:12"}
+{"id": "q06", "split": "test", "question": "What staffing and maintenance burden comes with an in-house retrieval pipeline?", "video_id": "62U6FLUCPWs", "stamp": "09:42"}
+{"id": "q07", "split": "dev", "question": "Can you pretrain a model on customer payment histories instead of text?", "video_id": "UB6hoWyh3B0", "stamp": "03:19"}
+{"id": "q08", "split": "test", "question": "Does pairing a strong lead model with cheaper worker models cut the cost of coding tasks?", "video_id": "maitMe9HCvw", "stamp": "19:25"}
+{"id": "q09", "split": "dev", "question": "How do you separate the root cause from correlated failures during an outage using AI?", "video_id": "L6_NiGIEXZQ", "stamp": "07:41"}
+{"id": "q10", "split": "test", "question": "Is there a way to test whether models recognize the math errors that children make?", "video_id": "qpmZID27t98", "stamp": "11:47"}
+{"id": "q11", "split": "dev", "question": "Which linters and type checkers should run before an agent's pull request gets reviewed?", "video_id": "-AKPRSYccJc", "stamp": "12:34"}
+{"id": "q12", "split": "test", "question": "What happens when you train a student model from old production logs with only one fresh step of its own?", "video_id": "ZTA0GwpAUak", "stamp": "13:26"}
+{"id": "q13", "split": "dev", "question": "How can linter error messages steer a coding agent?", "video_id": "am_oeAoUhew", "stamp": "14:45"}
+{"id": "q14", "split": "test", "question": "What metrics should a dashboard for an automated software development pipeline show?", "video_id": "nKjPBAw_N_0", "stamp": "08:25"}
+{"id": "q15", "split": "dev", "question": "Should a retailer reuse standard shopping protocols or build a custom sales chatbot?", "video_id": "G7cgLjZtmMU", "stamp": "15:38"}
+{"id": "q16", "split": "test", "question": "How are inference workloads being split across different kinds of accelerators and memory tiers?", "video_id": "pOvWgX7IJsc", "stamp": "08:20"}
+{"id": "q17", "split": "dev", "question": "How can I tell whether a crawler is really who it claims to be?", "video_id": "Gi4V8viBGYQ", "stamp": "09:10"}
+{"id": "q18", "split": "test", "question": "Are thin wrappers around a language model API worth launching?", "video_id": "MarPORTD8vo", "stamp": "07:44"}
+{"id": "q19", "split": "dev", "question": "Do pilot teams spread AI working practices to the rest of a company?", "video_id": "XqF-IFHBCkM", "stamp": "05:20"}
+{"id": "q20", "split": "test", "question": "How do I keep earlier context when generating a series of pictures during a live voice session?", "video_id": "xfPVBzDYjH4", "stamp": "05:20"}
+{"id": "q21", "split": "dev", "question": "Could techniques that stop made-up figures in finance also prevent fake legal citations?", "video_id": "Tt2kX2sgQio", "stamp": "15:34"}
+{"id": "q22", "split": "test", "question": "How is AI used to help analysts keep up with quarterly company calls?", "video_id": "b2GqTDWtg6s", "stamp": "07:17"}
+{"id": "q23", "split": "dev", "question": "Why do document extraction tools still leave operations staff with manual work?", "video_id": "08mH36_NVos", "stamp": "11:38"}
+{"id": "q24", "split": "test", "question": "What are the benefits of putting a personal AI assistant in a container?", "video_id": "F1DYkY1BlfM", "stamp": "04:00"}
+{"id": "q25", "split": "dev", "question": "If I switch language models, what has to stay the same for my stored memories to keep working?", "video_id": "apyrzaWj0Z4", "stamp": "11:25"}
+{"id": "q26", "split": "test", "question": "How does a large model repository store metadata separately from weights?", "video_id": "lyL5QhgIOxc", "stamp": "06:22"}
+{"id": "q27", "split": "dev", "question": "Do better search tools reduce the number of steps an agent takes, even when accuracy barely changes?", "video_id": "O84lhGc1OOI", "stamp": "10:24"}
+{"id": "q28", "split": "test", "question": "What are the risks of depending on a single model vendor?", "video_id": "x2bH0RKPgdc", "stamp": "04:40"}
+{"id": "q29", "split": "dev", "question": "How can a software company measure whether AI agents can use its product?", "video_id": "jRCpXUjz4CI", "stamp": "13:15"}
+{"id": "q30", "split": "test", "question": "How do you stress test a phone agent with callers who mumble or change their mind?", "video_id": "OmyqelTwpOo", "stamp": "15:34"}
+{"id": "q31", "split": "dev", "question": "How do you find where to cut speech audio when there is no pause between words?", "video_id": "E_Txocq-Lrw", "stamp": "08:19"}
+{"id": "q32", "split": "test", "question": "When should I choose speech-to-speech over a pipeline of transcription, text model, and synthesis?", "video_id": "-OXiljTJxQU", "stamp": "07:04"}
+{"id": "q33", "split": "dev", "question": "How do you create test data by starting from the answer and making the agent find it again?", "video_id": "c_SPW__jF9w", "stamp": "09:20"}
+{"id": "q34", "split": "test", "question": "What should go in a plan document so a coding agent doesn't lose its way?", "video_id": "5Bn0xro2ol8", "stamp": "08:19"}
+{"id": "q35", "split": "dev", "question": "Why is a network fault worse for a training cluster than for ordinary applications?", "video_id": "3j1dHivahFQ", "stamp": "13:28"}
+{"id": "q36", "split": "test", "question": "Can a real-time meeting assistant respond too quickly?", "video_id": "y9YQc9a3gNw", "stamp": "07:46"}
+{"id": "q37", "split": "dev", "question": "How much control over the interface should a company hand to the model?", "video_id": "QrMcNe2jjt8", "stamp": "13:29"}
+{"id": "q38", "split": "test", "question": "How can I give my editor all the documentation for a tool in one file?", "video_id": "huQPkrwVWwc", "stamp": "08:19"}
+{"id": "q39", "split": "dev", "question": "What compliance rules apply to AI systems that handle sensitive data in US federal agencies?", "video_id": "TnSGx36Ly0Q", "stamp": "09:25"}
+{"id": "q40", "split": "test", "question": "Should an AI product hide its weaknesses from users?", "video_id": "yG5d5UaGz1M", "stamp": "13:47"}
+{"id": "q41", "split": "dev", "question": "Can a smaller model trained on real business outcomes beat frontier models at financial advice?", "video_id": "Owb8g3yDyzo", "stamp": "14:26"}
+{"id": "q42", "split": "test", "question": "How do I stop looping agents from burning huge numbers of tokens?", "video_id": "AgBAOXVxt4A", "stamp": "38:51"}
+{"id": "q43", "split": "dev", "question": "What is an example of users tricking a chatbot into giving dangerous instructions through role play?", "video_id": "OrtBEBLMXdM", "stamp": "13:12"}
+{"id": "q44", "split": "test", "question": "Why do tests with heavy mocking give false confidence in agent-written code?", "video_id": "LlgiOCmFG_w", "stamp": "07:10"}
+{"id": "q45", "split": "dev", "question": "What is wrong with coding assistants that make all the changes at once?", "video_id": "CDqzWpwkSls", "stamp": "15:41"}
+{"id": "q46", "split": "test", "question": "Where should you store expert judgment that can't be written as a rubric?", "video_id": "yqF6XhzbWBk", "stamp": "12:24"}
+{"id": "q47", "split": "dev", "question": "How should evals account for an agent that takes a different route every run?", "video_id": "nxokqOq1imY", "stamp": "14:33"}
+{"id": "q48", "split": "test", "question": "When should a request go to a model on my own machine instead of a hosted one?", "video_id": "QHBjufYK8TA", "stamp": "29:39"}
+{"id": "q49", "split": "dev", "question": "How can you automatically check that a table schema change won't break later jobs?", "video_id": "MQiojLnK-E0", "stamp": "08:10"}
+{"id": "q50", "split": "test", "question": "What is the difference between a benchmark and a training environment for coding agents?", "video_id": "I8fs4omN1no", "stamp": "05:33"}

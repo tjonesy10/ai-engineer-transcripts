@@ -36,4 +36,5 @@ Don't load `index.json` (about 1 MB), `index.csv`, or `transcripts/` whole. A ty
 - Run the tests: `python3 -m unittest discover tests`
 - Don't edit `transcripts/`, `index.*`, `summary.json`, or `topics/` by hand. Scripts generate them. See "Refreshing" in `README.md`.
 - Add misheard names to `ALIASES` and topic pages to `TOPICS` in `aie.py`. After you change `TOPICS`, run `python3 aie.py topics` and update `llms.txt`.
+- After you change search, run `python3 benchmark/evaluate.py` and compare with `benchmark/README.md`.
 - Keep `aie.py` free of dependencies.
