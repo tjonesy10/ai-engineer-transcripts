@@ -4,6 +4,48 @@ English transcripts for the videos on the [AI Engineer YouTube channel](https://
 
 Pulled on December 17, 2026.
 
+## Use this repository for AI research
+
+Any AI agent, or person, can search the talks and cite them with timestamped links. Search needs Python 3.9 or later and nothing else: no packages, API key, or server.
+
+| Your AI can | Use |
+| --- | --- |
+| Run shell commands | `python3 aie.py`. [AGENTS.md](AGENTS.md) explains the workflow. |
+| Connect to MCP servers | `python3 aie.py mcp` |
+| Only fetch URLs | [llms.txt](llms.txt) and the [topic pages](topics/README.md) |
+
+```bash
+python3 aie.py talks "agent memory"                               # survey a topic
+python3 aie.py search "calibrate LLM judges" --since 2026-01-01   # find quotes
+python3 aie.py read qZj7sqmidqA --at 12:33                        # check the context
+```
+
+The first command builds a search index of about 90 MB in `.cache/`, which takes a few seconds. The index rebuilds when the transcripts change.
+
+### Connect an MCP client
+
+Claude Code reads `.mcp.json` when you open this repository. For other clients that use the `mcpServers` format, add this with your own path:
+
+```json
+{
+  "mcpServers": {
+    "ai-engineer-transcripts": {
+      "command": "python3",
+      "args": ["/path/to/ai-engineer-transcripts/aie.py", "mcp"]
+    }
+  }
+}
+```
+
+The server provides three read-only tools: `find_talks`, `search_passages`, and `read_transcript`.
+
+### Limitations
+
+- Search matches keywords and known spelling variants, not meaning. Try several phrasings.
+- Talks are speakers' claims, not verified facts. Check the date and the original source.
+- Search skips livestreams by default because they often repeat individual talks. To include them, use `--streams`.
+- The `--event` filter finds only talks with a recorded event. The 725 YouTube-sourced transcripts have none.
+
 ## Contents
 
 | | Count |
@@ -43,6 +85,12 @@ One video, "Your Fridge Is a Valid Payment Device" (`gonAewBZxfU`), has no capti
 
 ```
 README.md
+AGENTS.md                  research instructions for AI agents (CLAUDE.md imports it)
+llms.txt                   entry point for AIs that can only fetch URLs
+aie.py                     search, read, and MCP server
+.mcp.json                  MCP configuration
+topics/                    generated list of talks for each topic
+tests/                     tests for aie.py
 index.json                 one record per channel video, newest first
 index.csv                  same records as CSV
 summary.json               counts by tab, source, caption type and status
@@ -101,6 +149,9 @@ python scripts/fetch_official_transcripts.py
 
 # 3. Rebuild outputs only, without downloading anything.
 python scripts/fetch_transcripts.py --build
+
+# 4. Regenerate the topic pages.
+python aie.py topics
 ```
 
 Both fetch scripts are incremental. They keep a raw download cache in `raw/` (git-ignored) and skip videos that already have a saved transcript, so a refresh only downloads new uploads. To keep the cache outside the repo, set `AIE_RAW_DIR=/path/to/cache` for both scripts.
