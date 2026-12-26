@@ -33,6 +33,7 @@ If you can run Python, clone the repository and use `aie.py` instead. It searche
 ## Research papers
 
 - [World models](https://raw.githubusercontent.com/tjonesy10/ai-engineer-transcripts/main/research/world-models.md): 31 papers with summaries and related talks
+- [World models for language and coding agents](https://raw.githubusercontent.com/tjonesy10/ai-engineer-transcripts/main/research/world-models-for-agents.md): 28 papers with notes on seven
 
 ## Tools
 

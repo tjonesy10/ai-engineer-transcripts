@@ -2,7 +2,7 @@
 
 A world model predicts how an environment changes, often in response to an action. An agent can use one to plan, or to practice without touching the real environment.
 
-This list has 31 papers, each linked to arXiv, and the AI Engineer talks that discuss the same ideas. Last updated December 25, 2026.
+This list has 31 papers, each linked to arXiv, and the AI Engineer talks that discuss the same ideas. Last updated December 26, 2026.
 
 ## Start here
 
@@ -45,6 +45,8 @@ Read these five first:
 | 2026-08 | [Code World Model: Coding Agent as World Brain](https://arxiv.org/abs/2608.25927) | A coding agent keeps the world's state in code, and a video model draws it. Unrelated to Meta's CWM. |
 
 ## World models for language and coding agents
+
+These are highlights. For 28 papers with notes on the key ones, see [World models for language and coding agents](world-models-for-agents.md).
 
 | Date | Paper | What it reports |
 | --- | --- | --- |

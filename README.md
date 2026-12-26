@@ -26,6 +26,8 @@ The first command builds a search index of about 90 MB in `.cache/`, which takes
 
 [World models](research/world-models.md): 31 papers with short summaries, linked to related talks.
 
+[World models for language and coding agents](research/world-models-for-agents.md): 28 papers, with notes on seven of them.
+
 ### Connect an MCP client
 
 Claude Code reads `.mcp.json` when you open this repository. For other clients that use the `mcpServers` format, add this with your own path:
