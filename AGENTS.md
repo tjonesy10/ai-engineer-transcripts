@@ -8,6 +8,8 @@
 2. **Find evidence.** `python3 aie.py search "QUERY"` returns passages with timestamped links.
 3. **Check context.** `python3 aie.py read VIDEO_ID --at MM:SS` reads around a passage before you rely on it.
 
+For research papers, check the reading lists in `research/`. `aie.py` doesn't search them.
+
 Options for `talks` and `search`: `--since YYYY-MM-DD`, `--until YYYY-MM-DD`, `--event NAME`, `--limit N`, `--streams`, `--json`.
 
 ## Search well
